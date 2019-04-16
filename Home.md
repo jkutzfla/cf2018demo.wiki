@@ -8,3 +8,11 @@ code like this:
 this.getOrderTotal = function(currency='dollar') {}
 
 Crashes.
+
+the fix:
+function(currency) {
+if (currency === undefined) {
+currency = 'dollar';
+}
+
+}
